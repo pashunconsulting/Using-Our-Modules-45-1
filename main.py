@@ -1,0 +1,1 @@
+# 1) Open the file named "medals_by_country_and_type.py" inside the "final_chapter" folder 2) Replace the code so it PRINTS the total number of medals of all the countries in the list, split by gold/silver/bronze. 
